@@ -1,8 +1,7 @@
-name = "v20251104"
-main = "_worker.js"
+name = "edgetunnel"
+pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
-keep_vars = true
 
-#[[kv_namespaces]]
-#binding = "KV"			#KV绑定名默认不可修改
-#id = ""				#KV数据库id
+[[kv_namespaces]]
+binding = "KV"
+id = "eafaf0082d2a4eeb8f3da640afe98b66"
